@@ -1,0 +1,1712 @@
+{
+  "main": "Voting_optimized",
+  "severity_main": "Fractional_01",
+  "direct_main": "Tweedie_1",
+  "severity_scale": 1.5644166949714675,
+  "direct_scale": 1.0385341428411716,
+  "policy_grid": [
+    {
+      "r": 0.25,
+      "gamma": 0.3,
+      "cver": 10,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.3,
+      "cver": 10,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.3,
+      "cver": 10,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.3,
+      "cver": 10,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.3,
+      "cver": 10,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.3,
+      "cver": 10,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.3,
+      "cver": 15,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.3,
+      "cver": 15,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.3,
+      "cver": 15,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.3,
+      "cver": 15,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.3,
+      "cver": 15,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.3,
+      "cver": 15,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.3,
+      "cver": 25,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.3,
+      "cver": 25,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.3,
+      "cver": 25,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.3,
+      "cver": 25,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.3,
+      "cver": 25,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.3,
+      "cver": 25,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.4,
+      "cver": 10,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 0.27499999999999997,
+      "kappa": 2.25
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.4,
+      "cver": 10,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 0.27499999999999997,
+      "kappa": 2.25
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.4,
+      "cver": 10,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.4,
+      "cver": 10,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.4,
+      "cver": 10,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.4,
+      "cver": 10,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.4,
+      "cver": 15,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.4,
+      "cver": 15,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.4,
+      "cver": 15,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.4,
+      "cver": 15,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.4,
+      "cver": 15,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.4,
+      "cver": 15,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.4,
+      "cver": 25,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.4,
+      "cver": 25,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.4,
+      "cver": 25,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.4,
+      "cver": 25,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.4,
+      "cver": 25,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.4,
+      "cver": 25,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.5,
+      "cver": 10,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 0.27499999999999997,
+      "kappa": 2.35
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.5,
+      "cver": 10,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 0.27499999999999997,
+      "kappa": 2.35
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.5,
+      "cver": 10,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.5,
+      "cver": 10,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.5,
+      "cver": 10,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.5,
+      "cver": 10,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.5,
+      "cver": 15,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 0.27499999999999997,
+      "kappa": 2.25
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.5,
+      "cver": 15,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 0.27499999999999997,
+      "kappa": 2.25
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.5,
+      "cver": 15,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.5,
+      "cver": 15,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.5,
+      "cver": 15,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.5,
+      "cver": 15,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.5,
+      "cver": 25,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.5,
+      "cver": 25,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.5,
+      "cver": 25,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.5,
+      "cver": 25,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.5,
+      "cver": 25,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.25,
+      "gamma": 0.5,
+      "cver": 25,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.3,
+      "cver": 10,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.3,
+      "cver": 10,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.3,
+      "cver": 10,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.3,
+      "cver": 10,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.3,
+      "cver": 10,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.3,
+      "cver": 10,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.3,
+      "cver": 15,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.3,
+      "cver": 15,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.3,
+      "cver": 15,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.3,
+      "cver": 15,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.3,
+      "cver": 15,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.3,
+      "cver": 15,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.3,
+      "cver": 25,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.3,
+      "cver": 25,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.3,
+      "cver": 25,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.3,
+      "cver": 25,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.3,
+      "cver": 25,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.3,
+      "cver": 25,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.4,
+      "cver": 10,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 0.27499999999999997,
+      "kappa": 2.5
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.4,
+      "cver": 10,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 0.27499999999999997,
+      "kappa": 2.5
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.4,
+      "cver": 10,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.4,
+      "cver": 10,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.4,
+      "cver": 10,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.4,
+      "cver": 10,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.4,
+      "cver": 15,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.4,
+      "cver": 15,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.4,
+      "cver": 15,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.4,
+      "cver": 15,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.4,
+      "cver": 15,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.4,
+      "cver": 15,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.4,
+      "cver": 25,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.4,
+      "cver": 25,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.4,
+      "cver": 25,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.4,
+      "cver": 25,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.4,
+      "cver": 25,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.4,
+      "cver": 25,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.5,
+      "cver": 10,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 0.27499999999999997,
+      "kappa": 2.5
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.5,
+      "cver": 10,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 0.27499999999999997,
+      "kappa": 2.5
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.5,
+      "cver": 10,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.5,
+      "cver": 10,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.5,
+      "cver": 10,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.5,
+      "cver": 10,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.5,
+      "cver": 15,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 0.27499999999999997,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.5,
+      "cver": 15,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 0.27499999999999997,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.5,
+      "cver": 15,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.5,
+      "cver": 15,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.5,
+      "cver": 15,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.5,
+      "cver": 15,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.5,
+      "cver": 25,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.5,
+      "cver": 25,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.5,
+      "cver": 25,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.5,
+      "cver": 25,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.5,
+      "cver": 25,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.5,
+      "cver": 25,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.3,
+      "cver": 10,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.3,
+      "cver": 10,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.3,
+      "cver": 10,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.3,
+      "cver": 10,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.3,
+      "cver": 10,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.3,
+      "cver": 10,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.3,
+      "cver": 15,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.3,
+      "cver": 15,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.3,
+      "cver": 15,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.3,
+      "cver": 15,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.3,
+      "cver": 15,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.3,
+      "cver": 15,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.3,
+      "cver": 25,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.3,
+      "cver": 25,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.3,
+      "cver": 25,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.3,
+      "cver": 25,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.3,
+      "cver": 25,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.3,
+      "cver": 25,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.4,
+      "cver": 10,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 0.27499999999999997,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.4,
+      "cver": 10,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 0.27499999999999997,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.4,
+      "cver": 10,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.4,
+      "cver": 10,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.4,
+      "cver": 10,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.4,
+      "cver": 10,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.4,
+      "cver": 15,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.4,
+      "cver": 15,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.4,
+      "cver": 15,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.4,
+      "cver": 15,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.4,
+      "cver": 15,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.4,
+      "cver": 15,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.4,
+      "cver": 25,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.4,
+      "cver": 25,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.4,
+      "cver": 25,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.4,
+      "cver": 25,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.4,
+      "cver": 25,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.4,
+      "cver": 25,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.5,
+      "cver": 10,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 0.27499999999999997,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.5,
+      "cver": 10,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 0.27499999999999997,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.5,
+      "cver": 10,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.5,
+      "cver": 10,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.5,
+      "cver": 10,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.5,
+      "cver": 10,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.5,
+      "cver": 15,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 0.27499999999999997,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.5,
+      "cver": 15,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 0.27499999999999997,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.5,
+      "cver": 15,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.5,
+      "cver": 15,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.5,
+      "cver": 15,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.5,
+      "cver": 15,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.5,
+      "cver": 25,
+      "delta": 0,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.5,
+      "cver": 25,
+      "delta": 0,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.5,
+      "cver": 25,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.5,
+      "cver": 25,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.5,
+      "cver": 25,
+      "delta": 0.05,
+      "friction": "FP_ONLY",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.45,
+      "gamma": 0.5,
+      "cver": 25,
+      "delta": 0.05,
+      "friction": "ALL",
+      "cap": 0.45,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.4,
+      "cver": 15,
+      "delta": 0.02,
+      "friction": "FP_ONLY",
+      "cap": null,
+      "tau": 1.01,
+      "kappa": 1000.0
+    },
+    {
+      "r": 0.35,
+      "gamma": 0.4,
+      "cver": 15,
+      "delta": 0.02,
+      "friction": "ALL",
+      "cap": null,
+      "tau": 1.01,
+      "kappa": 1000.0
+    }
+  ],
+  "P80": 539.0319999999999,
+  "weights_optimized": [
+    0.25,
+    0.25,
+    0.5,
+    0.0
+  ],
+  "calibrator": "Platt_logit_prespecified",
+  "thresholds_raw": {
+    "Dummy": 0.31999999999999995,
+    "DT": 0.57,
+    "LR": 0.5099999999999999,
+    "RF": 0.4599999999999999,
+    "XGB": 0.4549999999999999,
+    "LGBM": 0.4099999999999999,
+    "LR_unweighted": 0.32999999999999996,
+    "RF_unweighted": 0.30999999999999994,
+    "XGB_unweighted": 0.36499999999999994,
+    "LGBM_unweighted": 0.22999999999999998,
+    "LR_C01": 0.635,
+    "LR_C1": 0.6,
+    "RF_small": 0.4499999999999999,
+    "XGB_small": 0.4499999999999999,
+    "XGB_mid": 0.31999999999999995,
+    "LGBM_small": 0.3499999999999999,
+    "Rule_customer": 0.33999999999999997,
+    "Rule_value": 0.3,
+    "Basket_LR": 0.27999999999999997,
+    "Voting_fixed": 0.4549999999999999,
+    "Voting_equal": 0.4599999999999999,
+    "Voting_optimized": 0.4699999999999999
+  },
+  "tau": 1.01,
+  "kappa": 1000.0,
+  "capacity": 0.45,
+  "horizon_days": 90,
+  "data_hash": "fabd1ea2e5b6151fea336310efcc4aa275daaac0c58f0cee6157ddabeeef2086",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.6.0",
+    "matplotlib": "3.10.0",
+    "joblib": "1.6.0",
+    "shap": "0.54.1"
+  },
+  "source": "/content/drive/MyDrive/big data/online_retail_II_raw_merged.parquet",
+  "seed": 42,
+  "calendar": {
+    "DEV_START": "2010-03-01 07:45:00",
+    "DEV_END": "2010-08-21 12:50:00",
+    "FIT_START": "2010-11-19 12:50:00",
+    "FIT_END": "2010-12-24 12:50:00",
+    "POL_START": "2011-03-24 12:50:00",
+    "POL_END": "2011-04-28 12:50:00",
+    "TEST_START": "2011-07-27 12:50:00",
+    "TEST_END": "2011-09-10 12:50:00"
+  },
+  "smoke_test": false,
+  "test_previously_explored_in_v4_v5": true,
+  "candidate_grid_predeclared_v6": true,
+  "selection_scores_not_independent": true
+}
